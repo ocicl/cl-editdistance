@@ -4,7 +4,7 @@ A Common Lisp implementation of edit distance.
 
 |---------+------------------------------------------------------|
 | source  | git:https://github.com/belambert/cl-editdistance.git |
-| commit  | ccb44e7                                              |
+| commit  | 51f6289                                              |
 | systems | edit-distance                                        |
 |---------+------------------------------------------------------|
   
